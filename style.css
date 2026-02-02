@@ -1,0 +1,177 @@
+/* ===============================
+   GLOBAL
+================================ */
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#120016;
+  color:#fff;
+}
+
+/* ===============================
+   HEADER
+================================ */
+.header{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:20px 10px;
+  background:linear-gradient(180deg,#2a0033,#1a001f);
+  border-bottom:2px solid #ff4fd8;
+}
+
+/* ===============================
+   LOGO TENGAH (SATU)
+================================ */
+.logo-center{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  border:3px solid #ff9de6;
+
+  margin-bottom:10px;
+
+  transform-style:preserve-3d;
+  animation:rotate3D 8s linear infinite;
+
+  box-shadow:
+    0 0 8px rgba(255,157,230,0.9),
+    0 0 18px rgba(180,0,255,0.8),
+    0 0 30px rgba(180,0,255,0.6);
+}
+
+/* ===============================
+   JUDUL
+================================ */
+.title{
+  text-align:center;
+}
+
+.title h1{
+  margin:0;
+  font-size:20px;
+  color:#ffffff;
+  text-shadow:0 0 8px rgba(255,79,216,0.8);
+}
+
+.title span{
+  font-size:12px;
+  letter-spacing:2px;
+  color:#ff9de6;
+}
+
+/* ===============================
+   ANIMASI LOGO 3D
+================================ */
+@keyframes rotate3D{
+  0%{
+    transform:perspective(800px) rotateY(0deg);
+  }
+  50%{
+    transform:perspective(800px) rotateY(180deg) rotateX(10deg);
+  }
+  100%{
+    transform:perspective(800px) rotateY(360deg);
+  }
+}
+
+/* ===============================
+   CONTAINER & SECTION
+================================ */
+.section{
+  background:#1a0024;
+  border-radius:10px;
+  margin-bottom:12px;
+  overflow:hidden;
+  border:1px solid rgba(255,79,216,0.3);
+}
+
+.section-header{
+  padding:12px;
+  font-weight:bold;
+  background:linear-gradient(90deg,#3a004d,#24002f);
+  color:#ff9de6;
+  cursor:pointer;
+}
+
+.section-content{
+  display:none;
+}
+
+/* ===============================
+   ITEM
+================================ */
+.item{
+  display:flex;
+  justify-content:space-between;
+  padding:10px;
+  border-top:1px solid rgba(255,79,216,0.2);
+  font-size:13px;
+}
+
+.item span{
+  color:#ffb3ec;
+  font-size:12px;
+}
+
+/* ===============================
+   PELANGGARAN BERAT - MERAH
+================================ */
+.section-header.berat{
+  background:linear-gradient(
+    90deg,
+    #7f1d1d,
+    #dc2626
+  );
+  color:#ffffff;
+  animation:dangerGlowRed 2s infinite;
+}
+
+/* Glow merah hidup */
+@keyframes dangerGlowRed{
+  0%,100%{
+    box-shadow:
+      0 0 15px rgba(220,38,38,0.6),
+      0 0 30px rgba(127,29,29,0.8);
+  }
+  50%{
+    box-shadow:
+      0 0 30px rgba(220,38,38,1),
+      0 0 60px rgba(185,28,28,1);
+  }
+}
+
+/* ===============================
+   TOTAL
+================================ */
+.total{
+  background:#1a0024;
+  padding:15px;
+  border-radius:10px;
+  margin-top:20px;
+  text-align:center;
+  border:1px solid rgba(255,79,216,0.4);
+}
+
+/* ===============================
+   RESET BUTTON
+================================ */
+.reset{
+  margin-top:15px;
+  background:#ff2f92;
+  border:none;
+  color:#fff;
+  padding:12px;
+  width:100%;
+  border-radius:8px;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 0 10px rgba(255,47,146,0.8);
+}
+
+.reset:hover{
+  background:#ff55aa;
+}
+
